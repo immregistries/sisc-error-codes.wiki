@@ -34,18 +34,27 @@
 
 ### Common Transform Values
 
-`[NOW]
-[NOW_NO_TIMEZONE]
-[TODAY]
-[TOMORROW]
-[LONG_TIME_FROM_NOW]
-[YESTERDAY]
-[DAY_BEFORE_YESTERDAY]
-[THREE_DAYS_AGO]`
+`[NOW]`
+
+`[NOW_NO_TIMEZONE]`
+
+`[TODAY]`
+
+`[TOMORROW]`
+
+`[LONG_TIME_FROM_NOW]`
+
+`[YESTERDAY]`
+
+`[DAY_BEFORE_YESTERDAY]`
+`[THREE_DAYS_AGO]`
 
 ### Transform commands
-`[HL7 reference] - Put HL7 reference in the brackets
-[MAP ...] - Change one value to another, e.g. [MAP ''=>'202 Wexford Ave']
-[TRUNC n] - Where n is a number, only first n digits will be kept`
+
+`[HL7 reference]` - Put HL7 reference in the brackets
+
+`[MAP ...]` - Change one value to another, e.g. [MAP ''=>'202 Wexford Ave']
+
+`[TRUNC n]` - Where n is a number, only first n digits will be kept`
 
 
