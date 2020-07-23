@@ -6,8 +6,8 @@
 
 * Create guidance for creating new codes, what sources we should depend on the future
 * Propose some new codes
-** Focus on a narrow scope? (e.g. PID segment)
-** Look at data quality business rules? 
+ * Focus on a narrow scope? (e.g. PID segment)
+ * Look at data quality business rules? 
 * Update guidance document language as appropriate
 
 ## Error Code Spreadsheet
