@@ -22,7 +22,7 @@
 
 * Create process for developing test cases
 * Create test cases for current codes
-* Create test cases that might be used by expanded code list
+* Create test cases for common issues
 
 ## Access Transform System
 
