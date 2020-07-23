@@ -2,7 +2,21 @@
 
 202-539-8990 | www.uberconference.com/krutland
 
+## Tasks
+
+* Create guidance for creating new codes, what sources we should depend on the future
+* Propose some new codes
+** Focus on a narrow scope? (e.g. PID segment)
+** Look at data quality business rules? 
+* Update guidance document language as appropriate
+
 ## Error Code Spreadsheet
+
+## Tasks
+
+* Create process for developing test cases
+* Create test cases for current codes
+* Create test cases that might be used by expanded code list
 
 [Error Codes in Google Spreadsheet](https://docs.google.com/spreadsheets/d/1in7FAdKQiQxtB4u2bzJHf1qM5pV05_FVXtwH5AuDIQ4/edit?usp=sharing)
 
