@@ -12,17 +12,17 @@
 
 ## Error Code Spreadsheet
 
-## Tasks
-
-* Create process for developing test cases
-* Create test cases for current codes
-* Create test cases that might be used by expanded code list
-
 [Error Codes in Google Spreadsheet](https://docs.google.com/spreadsheets/d/1in7FAdKQiQxtB4u2bzJHf1qM5pV05_FVXtwH5AuDIQ4/edit?usp=sharing)
 
 # Test Case Group
 
 202-871-0098 | www.uberconference.com/nbunker
+
+## Tasks
+
+* Create process for developing test cases
+* Create test cases for current codes
+* Create test cases that might be used by expanded code list
 
 ## Access Transform System
 
